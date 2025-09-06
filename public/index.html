@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hello C++ Web</title>
+</head>
+<body>
+  <h1>Hello, World! 👋 (printed from .html)</h1>
+  <p>This page is served by cpp-httplib.</p>
+  <pre id="api"></pre>
+  <script>
+    fetch('/api/hello').then(r => r.json()).then(j => {
+      document.getElementById('api').textContent = JSON.stringify(j, null, 2);
+    });
+  </script>
+</body>
+</html>
